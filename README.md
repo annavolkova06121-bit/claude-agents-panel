@@ -17,6 +17,16 @@
 
 `/team` — открыть панель, если её закрыли.
 
+## Громкий сигнал на телефон (Pushover)
+Когда долгая задача готова или нужно твоё решение, Claude может послать сигнал через Pushover. Он повторяется каждые 30 секунд, пока его не подтвердишь (не дольше 10 минут).
+
+1. Поставь приложение Pushover на телефон и заведи аккаунт на pushover.net. На главной странице будет User Key.
+2. На pushover.net/apps/build создай приложение (например, «Claude») и возьми его API Token.
+3. Добавь в переменные среды `PUSHOVER_USER` и `PUSHOVER_TOKEN` и начни новый чат. В чат ключи не присылай.
+4. Другой звук: переменная `PUSHOVER_SOUND` (по умолчанию `siren`), список на pushover.net/api#sounds.
+
+В облачной среде с ограниченной сетью нужен доступ к `api.pushover.net`.
+
 ## Установка
 ```
 /plugin install agents-pane --marketplace annavolkova06121-bit/claude-agents-panel
